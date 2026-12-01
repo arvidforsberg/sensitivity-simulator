@@ -1,9 +1,14 @@
-﻿function roll() {
+﻿var rolls = 0;
+
+function roll() {
     var nr1 = Math.random();
     var nr2 = Math.random();
     var treshold = 0.1;
     var text1 = document.getElementById("nr1");
     var text2 = document.getElementById("nr2");
+
+    rolls++;
+    document.getElementById("rolls").innerHTML = "Rolls: " + rolls;
 
     console.log(nr2);
 

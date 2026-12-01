@@ -17,6 +17,13 @@ button {
     bottom: 10%;
 }
 
+.rolls {
+    position: absolute;
+    top: 90%;
+    margin: 4px 0 0 0;
+    font-family: "PT Sans";
+}
+
 h2 {
     position: absolute;
     top: 10%;
