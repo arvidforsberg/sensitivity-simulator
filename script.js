@@ -5,7 +5,8 @@
     var text1 = document.getElementById("nr1");
     var text2 = document.getElementById("nr2");
 
-    console.log(nr1, nr3);
+    console.log(nr1);
+    console.log(nr2);
 
     if (nr1 >= 0.5) {
         text1.innerHtml = "Lower";
