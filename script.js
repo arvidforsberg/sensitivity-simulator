@@ -8,7 +8,7 @@
     console.log(nr1, nr2);
 
     if (nr1 >= 0.5) {
-        text1.innerHtml = "Lower";
+        text1.innerHTML = "Lower";
     } else {
         text1.innerHTML = "Higher";
     }
