@@ -23,7 +23,8 @@
     }
 }
 
-function reset() {
+// Puts both boxes back to how they strat.
+function resetBoxes() {
     document.getElementById("nr1").innerHTML = "press button";
     document.getElementById("nr2").innerHTML = "press button";
 }
