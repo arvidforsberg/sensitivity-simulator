@@ -4,8 +4,8 @@
     var treshold = 0.1;
     var text1 = document.getElementById("nr1");
     var text2 = document.getElementById("nr2");
-    text1.title = nr2.toFixed(2);
-    text2.title = nr1.toFixed(2);
+    text1.title = nr1.toFixed(2);
+    text2.title = nr2.toFixed(2);
 
     console.log(nr2);
 
