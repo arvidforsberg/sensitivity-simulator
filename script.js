@@ -18,7 +18,7 @@
             text2.innerHTML = threshold.toFixed(1);
             break;
         } else {
-            treshold += 0.1;
+            threshold += 0.1;
         }
     }
 }
