@@ -58,7 +58,7 @@ h2 {
 
 .buttons {
     display: grid;
-    grid-template-colums: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
     grid-gap: 10px;
 
     position: absolute;
