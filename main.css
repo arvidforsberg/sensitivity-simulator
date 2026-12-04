@@ -55,3 +55,19 @@ h2 {
     padding: 0;
     background-color: white;
 }
+
+.buttons {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    column-gap: 10px;
+
+    position: absolute;
+    bottom: 10%;
+    padding: 0;
+    background-color: transparent;
+}
+
+.buttons button {
+    position: static;
+}
