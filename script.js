@@ -28,5 +28,5 @@ function reset() {
     var text2 = document.getElementById("nr2");
 
     text1.innerHTML = "press button";
-    text2.innerHtml = "press button";
+    text2.innerHTML = "press button";
 }
