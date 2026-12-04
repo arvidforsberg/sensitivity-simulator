@@ -58,7 +58,7 @@ h2 {
 
 .buttons {
     display: grid;
-    grid-auto-flw: column;
+    grid-auto-flow: column;
     grid-auto-columns: 1fr;
     column-gap: 10px;
 
