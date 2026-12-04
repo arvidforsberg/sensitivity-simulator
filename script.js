@@ -24,6 +24,6 @@
 }
 
 function reset() {
-    document.getElementById("nr1").innerHTML = "press button";
+    document.getElementById("nr1").innerHTML = "press buton";
     document.getElementById("nr2").innerHTML = "press button";
 }
